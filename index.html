@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>Manhwa Recommendation</title>
+</head>
+
+
+
+<body>
+  <div id="imgModal" class="modal" style="display:none;">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="modalImg">
+    <div id="modalText"></div>
+  </div>
+
+  <header>
+    <div id="menu-icon">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Content</a>
+      <a href="#contact">Contact</a>
+
+
+      <div class="menu-tip">
+        💡 Tap the image to get information related to the manhwa!
+      </div>
+    </nav>
+  </header>
+
+
+  <section class="home" id="home">
+    <div class="home-img">
+      <img src="assets/images/freepik__upload__5579.png" alt="Main logo">
+    </div>
+    <div class="home-content">
+      <h1> Top 20+ Action manhwas with 100+ chapters </h1>
+      <br><br><br>
+      <h6 class="typing-text">Here you can find the top 20+ community favourite manhwas including Action
+        also has 100+ chapters.</h6>
+    </div>
+  </section>
+
+
+  <a href="#" class="btn">⬆</a>
+
+  <section class="services" id="services">
+    <h3>The Top 23 popular Manhwas With Action </h3>
+    <div class="hover-info-box">
+      💡 Tap the image to get information related to the manhwa!
+    </div>
+    <br><br><br>
+
+
+    <ol class="card-grid">
+      <li>
+        <div class="card">
+          <p class="manhwa-title">1. Solo Leveling</p>
+          <img src="assets/images/solo.jpg" alt="Solo Leveling"
+            onclick="openModal('assets/images/solo.jpg', 'Solo Leveling: In a world where hunters fight monsters from mysterious gates, Sung Jin-Woo, the weakest E-rank hunter, struggles to survive. After a near-death encounter in a dangerous dungeon, he gains a unique ability: a system that allows him to grow stronger through quests and leveling up—like in a video game. As he trains and rises in power, Jin-Woo becomes an incredibly overpowered hunter, uncovering dark secrets behind the gates, monsters, and a looming threat that could end humanity. \n\n Overpowered Hunter, Leveling System\n Status: Completed \n Chapters: 200')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">2. Omniscient Reader's Viewpoint</p>
+          <img src="assets/images/omniscent.jpg" alt="Omniscient Reader's Viewpoint"
+            onclick="openModal('assets/images/omniscent.jpg', 'Omniscient Reader\'s Viewpoint: Kim Dokja, the lone reader who finished a serialized novel, wakes to find the novel\'s events unfolding in real life. Armed with knowledge of the plot and characters, he manipulates outcomes to survive and protect those he cares about while uncovering hidden threats.\n\nMeta Fiction, Survival, Strategy\n Status: Ongoing \n Chapters: 290+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">3. The Beginning After the End</p>
+          <img src="assets/images/tbate.jpg" alt="The Beginning After the End"
+            onclick="openModal('assets/images/tbate.jpg', 'The Beginning After the End: Reincarnated into a magical world as Arthur Leywin, a former king gets a second life to protect loved ones and atone for past mistakes. He navigates political intrigue, powerful magic, and personal growth while uncovering his true heritage.\n\nReincarnation, High Fantasy, Growth\n Status: Ongoing \n Chapters: 220+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">4. SSS-class Revival Hunter</p>
+          <img src="assets/images/sss.jpg" alt="SSS-class Revival Hunter"
+            onclick="openModal('assets/images/sss.jpg', 'SSS-class Revival Hunter: After a fatal betrayal, a hunter awakens with the power to revive and alter outcomes—using each life to become unstoppable. He stalks the shadows of the hunting world to seek revenge, reclaim honor, and uncover the system behind his power.\n\nRevenge, Resurrection, Action\n Status: Ongoing \n Chapters: 150+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">5. The Star Embracing Swordsmaster</p>
+          <img src="assets/images/star_embracing.jpg" alt="The Star Embracing Swordsmaster"
+            onclick="openModal('assets/images/star_embracing.jpg', 'The Star Embracing Swordsmaster: A once-forgotten swordsman trains relentlessly to challenge the gods, combining martial skill with cosmic ambition. His journey is full of duels, mentorship, and the pursuit of legendary power.\n\nMartial Arts, Epic, Swordplay\n Status: Ongoing \n Chapters: 100+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">6. Player who returned 10,000 year later</p>
+          <img src="assets/images/player_who_returned.jpg" alt="After Ten Millennia in Hell"
+            onclick="openModal('assets/images/player_who_returned.jpg', 'After Ten Millennia in Hell: After an unimaginable ordeal lasting millennia, the protagonist returns to a changed world with unmatched power and a burning will to survive. He navigates ancient threats, new politics, and powers born from endless suffering.\n\nEndurance, Rebirth, Overpowered\n Status: Ongoing \n Chapters: 130+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">7. The Return of Disaster Class Hero</p>
+          <img src="assets/images/retutn_of_dis.jpg" alt="The Return of Disaster Class Hero"
+            onclick="openModal('assets/images/retutn_of_dis.jpg', 'The Return of Disaster Class Hero: A hero once labeled a disaster-class threat returns to right past wrongs and prevent catastrophes only he can foresee. He battles factions, monsters, and the weight of prophecy as he reshapes his legacy.\n\nRedemption, Action, Strategy\n Status: Ongoing \n Chapters: 150+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">8. Mercenary Enrollment</p>
+          <img src="assets/images/mercenary_enrollment.jpg" alt="Mercenary Enrollment"
+            onclick="openModal('assets/images/mercenary_enrollment.jpg', 'Mercenary Enrollment: A battle-hardened mercenary hides his past as he enrolls in school to protect his younger sibling, blending everyday life with violent confrontations. His combat prowess forces him into underground conflicts and moral dilemmas.\n\nSlice-of-Life, Action, Family\n Status: Completed \n Chapters: 180')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">9. The Constellations Are My Disciples</p>
+          <img src="assets/images/my_disciples.webp" alt="The Constellations Are My Disciples"
+            onclick="openModal('assets/images/my_disciples.webp', 'The Constellations Are My Disciples: After achieving legendary status, a martial master guides destined disciples chosen by the constellations—each relationship reshaping fate and power. A blend of cosmic mystique and character-driven growth.\n\nMartial, Mentorship, Cosmic\n Status: Ongoing \n Chapters: 140')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">10. The Novel's Extra</p>
+          <img src="assets/images/novels_extra.webp" alt="The Novel's Extra"
+            onclick="openModal('assets/images/novels_extra.webp', 'The Novel\'s Extra: An NPC and background character awakens with self-awareness and fights to survive as he upends the original plot. He uses wit and unexpected alliances to change the narrative written for him.\n\nMeta, Strategy, Character-Driven\n Status: Completed \n Chapters: 140+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">11. Mythic Item Obtained</p>
+          <img src="assets/images/myhtic_item.jpg" alt="Mythic Item Obtained"
+            onclick="openModal('assets/images/myhtic_item.jpg', 'Mythic Item Obtained: When a protagonist acquires a fabled artifact, ordinary life turns into a gauntlet of power struggles and dangerous attention. The item grants unique abilities but carries a burden that reshapes destiny.\n\nArtifacts, Power Fantasy, Conflict\n Status: Ongoing \n Chapters: 120+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">12. Eleceed</p>
+          <img src="assets/images/eleceed.jpg" alt="Eleceed"
+            onclick="openModal('assets/images/eleceed.jpg', 'Eleceed: A kind-hearted boy bonds with a powerful, mysterious ally and trains to protect friends while confronting secret organizations and dangerous adversaries. Fast-paced battles mixed with humor and heart.\n\nAction, Comedy, Supernatural\n Status: Ongoing \n Chapters: 150+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">13. The Martial God Who Regressed Back To Level 2</p>
+          <img src="assets/images/martial_god.jpg" alt="The Martial God Who Regressed Back To Level 2"
+            onclick="openModal('assets/images/martial_god.jpg', 'The Martial God Who Regressed Back To Level 2: After losing everything, a supreme martial artist is pushed back to early stages and must rebuild his strength, alliances, and reputation in a brutal world. His return is marked by vengeance, technique, and tactical mastery.\n\nMartial Arts, Rebirth, Revenge\n Status: Ongoing \n Chapters: 140+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">14. Second Life Ranker</p>
+          <img src="assets/images/second_life_ranker.jpg" alt="Second Life Ranker"
+            onclick="openModal('assets/images/second_life_ranker.jpg', 'Second Life Ranker: After a tragic loss, Yeon-woo enters the dangerous Tower of the Sun and trains to become a ranker, seeking vengeance and to protect what remains of his world. The story emphasizes strategy, rivalry, and climbing an unforgiving ladder of power.\n\nTower Climbing, Strategy, Growth\n Status: Completed \n Chapters: 110+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">15. The Knight King who Returned With A God</p>
+          <img src="assets/images/knight_king.webp" alt="The Knight King who Returned With A God"
+            onclick="openModal('assets/images/knight_king.webp', 'The Knight King who Returned With A God: A fallen monarch returns intertwined with divine might, reshaping kingdoms and confronting conspiracies that toppled his reign. Epic battles and political intrigue follow as he reclaims his destiny.\n\nPolitical Intrigue, Divine Power, Epic\n Status: Ongoing \n Chapters: 130+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">16. Level up with the God</p>
+          <img src="assets/images/level_up_with_gods.jpg" alt="Level up with the God"
+            onclick="openModal('assets/images/level_up_with_gods.jpg', 'Level up with the God: A mortal forms a pact with a godlike entity and accelerates through power tiers, facing divine trials and growing beyond human limits. The series explores the cost of rapid ascension and the moral choices that come with it.\n\nGod Pact, Power Growth, Moral Conflict\n Status: Ongoing \n Chapters: 120+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">17. Doom Breaker</p>
+          <img src="assets/images/doom_breaker.jpg" alt="Doom Breaker"
+            onclick="openModal('assets/images/doom_breaker.jpg', 'Doom Breaker: Destined to repeat a tragic fate, a hero fights to shatter a preordained cycle of destruction and rewrite the future. He uses cunning, alliances, and raw power to fracture fate itself.\n\nTime Loop, Fate vs Free Will, Action\n Status: Ongoing \n Chapters: 110+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">18. Surviving The Game As A Barbarian</p>
+          <img src="assets/images/surviving_barbarian.webp" alt="Surviving The Game As A Barbarian"
+            onclick="openModal('assets/images/surviving_barbarian.webp', 'Surviving The Game As A Barbarian: Transported into a game-like world as a brute warrior, the protagonist uses raw strength and guile to conquer dungeons and hostile players. The story balances survival mechanics with character growth and strategic combat.\n\nGame World, Survival, Combat\n Status: Ongoing \n Chapters: 100+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">19. Boundless Ascension</p>
+          <img src="assets/images/ascension.jpg" alt="Boundless Ascension"
+            onclick="openModal('assets/images/ascension.jpg', 'Boundless Ascension: A determined protagonist climbs ever-higher ranks through trials that test resolve, skill, and heart, aiming for limitless power and enlightenment. Each layer reveals new challenges and greater foes.\n\nAscension, Trials, Epic Journey\n Status: Ongoing \n Chapters: 130+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">20. A Returner Magic Should Be Special</p>
+          <img src="assets/images/returner_magic.jpg" alt="A Returner Magic Should Be Special"
+            onclick="openModal('assets/images/returner_magic.jpg', 'A Returner Magic Should Be Special: After failing to save the world, a returner goes back in time with knowledge of future calamities and trains his allies with unique magical insight. Combining planning and power, they aim to avert disaster.\n\nTime Travel, Magic, Strategy\n Status: Completed \n Chapters: 120+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">21. The Player Who Can't Level Up</p>
+          <img src="assets/images/player_cant_level_up.jpg" alt="The Player Who Can't Level Up"
+            onclick="openModal('assets/images/player_cant_level_up.jpg', 'The Player Who Can\'t Level Up: Struggling with a stalled leveling system, the protagonist discovers unconventional ways to grow—skills, tactics, and allies replace raw XP as the means to survive. It\'s a story about ingenuity over stats.\n\nUnderdog, Strategy, Growth\n Status: Ongoing \n Chapters: 220+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">22. Reality Quest</p>
+          <img src="assets/images/reality_quest.webp" alt="Reality Quest"
+            onclick="openModal('assets/images/reality_quest.webp', 'Reality Quest: Players face quests that leak into real life, forcing them to confront physical and psychological stakes as virtual challenges become real. The series examines consequence, teamwork, and survival.\n\nGame-Reality, Teamwork, Survival\n Status: Ongoing \n Chapters: 180+')">
+        </div>
+      </li>
+      <li>
+        <div class="card">
+          <p class="manhwa-title">23. The Archmage's Restaurant</p>
+          <img src="assets/images/archmage_rest.jpg" alt="The Archmage's Restaurant"
+            onclick="openModal('assets/images/archmage_rest.jpg', 'The Archmage\'s Restaurant: A renowned archmage opens a diner where magical dishes heal, empower, and reveal secrets—serving both taste and plot twists. Charming, cozy, and surprisingly tactical as guests bring conflict and lore.\n\nSlice-of-Life, Magic, Worldbuilding\n Status: Ongoing \n Chapters: 100+')">
+        </div>
+      </li>
+
+    </ol>
+
+
+
+  </section>
+
+
+
+  <section class="contact" id="contact">
+    <!-- <video autoplay muted loop id="bg-video">
+      <source src="assets/videos/footer.mp4" type="video/mp4">
+
+    </video> -->
+
+    <div class="overlay"></div>
+
+    <div class="contact-content">
+      <h1>Review</h1>
+      <h2>Love manhwa as much as we do? 💥📖
+        Have a recommendation, found a hidden gem, or want us to review your favorite series?
+        Feel free to reach out anytime — your suggestions help this site grow stronger!
+      </h2>
+
+      <div class="comments">
+        <textarea placeholder="Share your thoughts, recommendations, or favorite manhwa..."></textarea>
+      </div>
+      <button class="submit-btn">Submit Review</button>
+
+      <h1>Reach Out</h1>
+
+      <div class="social-icons">
+        <a href="https://x.com/" aria-label="Follow us on Twitter/X" title="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.instagram.com/" aria-label="Follow us on Twitter/X" title="Twitter/X"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
